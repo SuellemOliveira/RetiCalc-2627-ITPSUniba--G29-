@@ -1,8 +1,7 @@
 # RetiCalc-2627-ITPSUniba--G29-
 
-===========================================================
   CONSEGNA TCP - ESERCIZIO CLIENT/SERVER
-============================================================
+
 
 Autore:  Areeba Noor, Suellem Oliveira Santos de Jesus, Simone Rizzi 
 Gruppo: G29
