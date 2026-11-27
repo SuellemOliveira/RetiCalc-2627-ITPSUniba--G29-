@@ -61,11 +61,15 @@ Non sono inclusi eseguibili ne' cartelle di build.
 5. COMPILAZIONE ED ESECUZIONE
 ------------------------------------------------------------
 Windows (MinGW):
+
     gcc serverTCP_G29.c -o server.exe -lws2_32
+    
     gcc clientTCP_G29.c -o client.exe -lws2_32
 
 Linux:
+
     gcc serverTCP_G29.c -o server
+    
     gcc clientTCP_G29.c -o client
 
 Esecuzione: avviare prima il server, poi il client.
@@ -77,18 +81,28 @@ Esecuzione: avviare prima il server, poi il client.
 Sessione di test eseguita su localhost (127.0.0.1), porta 27015:
 
   Client:
+  
     connesso con il client il cui nome IP: 127.0.0.1
+    
     Messaggio dal server: connessione avvenuta
+    
     Risultato ricevuto dal server: 25
+    
     Il server ha inviato QUIT. Chiusura della connessione.
+    
     Client terminato.
 
   Server:
+  
     Server in ascolto sulla porta 27015...
+    
     Connessione accettata da 127.0.0.1
+    
     la somma di 20+10-5=25
+    
     la somma di 80+50-30=100
+    
     Connessione chiusa. In attesa di un nuovo client...
 
-============================================================
+
 
