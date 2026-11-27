@@ -4,12 +4,14 @@
 
 
 Autore:  Areeba Noor, Suellem Oliveira Santos de Jesus, Simone Rizzi 
+
 Gruppo: G29
 
 ------------------------------------------------------------
 1. SISTEMA OPERATIVO UTILIZZATO
 ------------------------------------------------------------
 Windows 11 (64 bit)
+
 Compilatore: GCC (MinGW) tramite Eclipse IDE for C/C++ Developers
 
 ------------------------------------------------------------
