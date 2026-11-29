@@ -1,6 +1,4 @@
-# RetiCalc-2627-ITPSUniba--G29-
-
-  CONSEGNA TCP - ESERCIZIO CLIENT/SERVER
+ CONSEGNA TCP - ESERCIZIO CLIENT/SERVER
 
 
 Autore:  Areeba Noor, Suellem Oliveira Santos de Jesus, Simone Rizzi 
@@ -17,7 +15,7 @@ Compilatore: GCC (MinGW) tramite Eclipse IDE for C/C++ Developers
 ------------------------------------------------------------
 2. STRUTTURA DELLA CONSEGNA
 ------------------------------------------------------------
-consegnaTCP/
+RetiCalc-2627-ITPSUniba--G29-/
 └── TCP/
     ├── clientTCP_G29.c
     ├── serverTCP_G29.c
