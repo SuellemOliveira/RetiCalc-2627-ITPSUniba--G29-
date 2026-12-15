@@ -1,7 +1,9 @@
 # II Assegnazione di Laboratorio: socket UDP e DNS
 
 **Corso:** Reti di Calcolatori a.a. 2026-27
+
 **Gruppo:** G29 - Areeba Noor, Suellem Oliveira Santos de Jesus, Simone Rizzi 
+
 **Sistema operativo utilizzato:** Windows 10/11 (compilatore MinGW GCC 9.2.0, IDE Eclipse CDT)
 
 ## Descrizione
